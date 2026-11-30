@@ -3,12 +3,12 @@
 Sistema de gestión para una importadora de videojuegos.
 Este sistema permite administrar el catálogo de videojuegos, consultar los clientes, visualizar pedidos y controlar reposiciones de stock. También ofrece reportes estadísticos para seguimiento de las operaciones.
 
-##Tecnologías
+## Tecnologías
 
 Se utiliz+o Python, MongoDB y PyMongo.
 
 
-##Estructura de la base de datos
+## Estructura de la base de datos
 
 La base de datos se llama "importadora_videojuegos" y tiene cuatro colecciones:
 
