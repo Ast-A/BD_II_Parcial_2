@@ -330,6 +330,9 @@ def main():
             else:
                 print("\nOpción incorrecta. Intente nuevamente.")
 
+    except PyMongoError as error:
+        print("\nOcurrio un error al trabajar con MongoDB")
+        print("Detalle:", error)
     finally:
         cliente.close()
         print("Conexión cerrada.")
